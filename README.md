@@ -128,7 +128,6 @@ Frontend:
 
 The platform uses subdomain-based multi-tenancy where each store gets a unique subdomain (e.g., `store-name.myapp.com`). All data is isolated by `storeId` with automatic tenant filtering at the middleware level.
 
-See `.kiro/specs/ecommerce-saas-platform/design.md` for detailed architecture documentation.
 
 ## License
 
