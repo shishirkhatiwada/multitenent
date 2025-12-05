@@ -1,0 +1,94 @@
+# ===================================
+# Backend .gitignore
+# ===================================
+
+# Dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment variables
+.env
+.env.local
+.env.development
+.env.test
+.env.production
+.env*.local
+
+# Build output
+dist/
+build/
+*.js.map
+
+# TypeScript
+*.tsbuildinfo
+tsconfig.tsbuildinfo
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Testing
+coverage/
+.nyc_output/
+*.lcov
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+prisma/dev.db
+prisma/dev.db-journal
+
+# Prisma
+prisma/migrations/**/migration.sql.bak
+
+# Uploads & Storage
+uploads/
+public/uploads/
+temp/
+tmp/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker
+docker-compose.override.yml
+.dockerignore
+
+# Secrets & Keys
+*.pem
+*.key
+*.cert
+*.crt
+secrets/
+keys/
+
+# Backup files
+*.bak
+*.backup
+*.old
+
+# Cache
+.cache/
+.eslintcache
+.node_repl_history
+
+# PM2
+.pm2/
+pm2.config.js
+
+# Debug
+debug.log

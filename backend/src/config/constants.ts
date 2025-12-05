@@ -1,0 +1,118 @@
+export const APP_CONSTANTS = {
+  API_VERSION: 'v1',
+  API_PREFIX: '/api/v1',
+  
+  // Pagination defaults
+  DEFAULT_PAGE: 1,
+  DEFAULT_LIMIT: 20,
+  MAX_LIMIT: 100,
+  
+  // Token types
+  TOKEN_TYPES: {
+    ACCESS: 'access',
+    REFRESH: 'refresh',
+    RESET_PASSWORD: 'reset_password',
+  },
+  
+  // Subscription tiers
+  SUBSCRIPTION_TIERS: {
+    FREE: {
+      name: 'FREE',
+      productLimit: 10,
+      features: ['basic_analytics', 'single_theme'],
+    },
+    BASIC: {
+      name: 'BASIC',
+      productLimit: 100,
+      features: ['basic_analytics', 'all_themes', 'custom_domain'],
+    },
+    PRO: {
+      name: 'PRO',
+      productLimit: -1, // unlimited
+      features: ['advanced_analytics', 'all_themes', 'custom_domain', 'ai_features', 'priority_support'],
+    },
+  },
+  
+  // Order statuses
+  ORDER_STATUS: {
+    PENDING: 'PENDING',
+    PAID: 'PAID',
+    PROCESSING: 'PROCESSING',
+    SHIPPED: 'SHIPPED',
+    DELIVERED: 'DELIVERED',
+    CANCELLED: 'CANCELLED',
+    REFUNDED: 'REFUNDED',
+  },
+  
+  // Payment methods
+  PAYMENT_METHODS: {
+    STRIPE: 'STRIPE',
+    KHALTI: 'KHALTI',
+    ESEWA: 'ESEWA',
+    COD: 'COD',
+  },
+} as const;
+
+export const HTTP_STATUS = {
+  OK: 200,
+  CREATED: 201,
+  NO_CONTENT: 204,
+  BAD_REQUEST: 400,
+  UNAUTHORIZED: 401,
+  FORBIDDEN: 403,
+  NOT_FOUND: 404,
+  CONFLICT: 409,
+  UNPROCESSABLE_ENTITY: 422,
+  INTERNAL_SERVER_ERROR: 500,
+} as const;
+
+export const ERROR_CODES = {
+  // Validation errors (400)
+  VALIDATION_ERROR: 'VALIDATION_ERROR',
+  INVALID_INPUT: 'INVALID_INPUT',
+  MISSING_FIELD: 'MISSING_FIELD',
+  
+  // Authentication errors (401)
+  AUTHENTICATION_ERROR: 'AUTHENTICATION_ERROR',
+  INVALID_TOKEN: 'INVALID_TOKEN',
+  TOKEN_EXPIRED: 'TOKEN_EXPIRED',
+  INVALID_CREDENTIALS: 'INVALID_CREDENTIALS',
+  
+  // Authorization errors (403)
+  AUTHORIZATION_ERROR: 'AUTHORIZATION_ERROR',
+  INSUFFICIENT_PERMISSIONS: 'INSUFFICIENT_PERMISSIONS',
+  TENANT_ISOLATION_VIOLATION: 'TENANT_ISOLATION_VIOLATION',
+  SUBSCRIPTION_LIMIT_EXCEEDED: 'SUBSCRIPTION_LIMIT_EXCEEDED',
+  STORE_SUSPENDED: 'STORE_SUSPENDED',
+  
+  // Not found errors (404)
+  NOT_FOUND: 'NOT_FOUND',
+  RESOURCE_NOT_FOUND: 'RESOURCE_NOT_FOUND',
+  STORE_NOT_FOUND: 'STORE_NOT_FOUND',
+  
+  // Conflict errors (409)
+  DUPLICATE_ENTRY: 'DUPLICATE_ENTRY',
+  DUPLICATE_SUBDOMAIN: 'DUPLICATE_SUBDOMAIN',
+  DUPLICATE_SKU: 'DUPLICATE_SKU',
+  CONCURRENT_MODIFICATION: 'CONCURRENT_MODIFICATION',
+  
+  // Business logic errors (422)
+  INSUFFICIENT_INVENTORY: 'INSUFFICIENT_INVENTORY',
+  INVALID_ORDER_STATUS: 'INVALID_ORDER_STATUS',
+  EXPIRED_DISCOUNT: 'EXPIRED_DISCOUNT',
+  DISCOUNT_LIMIT_EXCEEDED: 'DISCOUNT_LIMIT_EXCEEDED',
+  INVALID_PAYMENT_METHOD: 'INVALID_PAYMENT_METHOD',
+  
+  // External service errors (502/503)
+  PAYMENT_FAILED: 'PAYMENT_FAILED',
+  PAYMENT_SERVICE_ERROR: 'PAYMENT_SERVICE_ERROR',
+  EMAIL_SERVICE_ERROR: 'EMAIL_SERVICE_ERROR',
+  STORAGE_SERVICE_ERROR: 'STORAGE_SERVICE_ERROR',
+  AI_SERVICE_ERROR: 'AI_SERVICE_ERROR',
+  EXTERNAL_SERVICE_ERROR: 'EXTERNAL_SERVICE_ERROR',
+  
+  // Internal errors (500)
+  INTERNAL_ERROR: 'INTERNAL_ERROR',
+  DATABASE_ERROR: 'DATABASE_ERROR',
+  FILE_UPLOAD_ERROR: 'FILE_UPLOAD_ERROR',
+} as const;
