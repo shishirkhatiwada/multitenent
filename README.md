@@ -8,7 +8,6 @@ A multi-tenant eCommerce SaaS platform similar to Shopify/Blanxer, enabling user
 ecommerce-saas-platform/
 ├── backend/          # Express.js API server
 ├── frontend/         # Next.js 15 application
-└── .kiro/           # Kiro specs and documentation
 ```
 
 ## Tech Stack
