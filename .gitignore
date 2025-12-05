@@ -72,8 +72,18 @@ temp/
 uploads/
 public/uploads/
 
-# Documentation (generated)
+# Documentation
+*.md
+!README.md
 docs/api/
+
+# Test files
+*.test.ts
+*.test.js
+*.spec.ts
+*.spec.js
+**/tests/
+**/__tests__/
 
 # Package manager
 package-lock.json
